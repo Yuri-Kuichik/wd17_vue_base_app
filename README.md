@@ -7,7 +7,7 @@ git clone (url from github)
 
 ## Перейти в папку проекта
 ```sh
-cd .\wd13_vue_base_app\
+cd .\wd17_vue_base_app\
 ```
 
 ## Создать свою ветку (это ваша ветка "main")
